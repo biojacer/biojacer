@@ -30,6 +30,6 @@
 
 **BEYOND THE INTERFACE. WITHIN THE SYSTEM.**
 
-<sub>BIOJACER // EOF · SYSTEM OPERATIONAL</sub>
+<sub>Ruddy Tavarez // EOF · SYSTEM OPERATIONAL</sub>
 
 </div>
