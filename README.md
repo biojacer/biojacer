@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="760" alt="BIOJACER — Infrastructure, Security, Engineering" />
+<img src="assets/header.svg" width="760" alt="Ruddy Tavarez — Infrastructure, Security, Engineering" />
 
 <img src="assets/terminal.gif" width="520" alt="System online — technical domains" />
 
