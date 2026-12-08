@@ -30,6 +30,6 @@
 
 **BEYOND THE INTERFACE. WITHIN THE SYSTEM.**
 
-<sub>Ruddy Tavarez // EOF · SYSTEM OPERATIONAL</sub>
+<sub>One day at time</sub>
 
 </div>
