@@ -30,6 +30,7 @@
 
 **BEYOND THE INTERFACE. WITHIN THE SYSTEM.**
 
-<sub>One day at time</sub>
+<sub>Matthew 16:26: “What good will it do a person to gain the whole world if they lose their soul? Or what can a person give in exchange for their soul?”
+So, friends, seek first the kingdom of God and His righteousness, and all these things will be added to you.</sub>
 
 </div>
